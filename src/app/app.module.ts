@@ -9,7 +9,6 @@ import { HomeModule } from './modules/home/home.module';
 
 @NgModule({
   declarations: [
-    AppComponent
   ],
   imports: [
     BrowserModule,
@@ -17,6 +16,6 @@ import { HomeModule } from './modules/home/home.module';
     HomeModule
   ],
   providers: [],
-  bootstrap: [AppComponent]
+  bootstrap: []
 })
 export class AppModule { }
